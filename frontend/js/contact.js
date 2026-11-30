@@ -1,0 +1,1 @@
+document.querySelector('#contact-form').addEventListener('submit',event=>{event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;document.querySelector('#contact-feedback').textContent='Thanks for your note. Please email hello@pilora.example to send it to the team.';form.reset()});

@@ -1,0 +1,3 @@
+.site-header{z-index:42}
+.main-nav{right:auto}
+@media(max-width:650px){.main-nav{right:auto;top:0}}

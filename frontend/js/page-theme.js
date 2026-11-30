@@ -1,0 +1,1 @@
+const key='PILORA-theme',button=document.querySelector('.theme-toggle');const set=theme=>{document.body.classList.toggle('dark',theme==='dark');localStorage.setItem(key,theme)};set((localStorage.getItem(key)||localStorage.getItem('verdene-theme'))==='dark'?'dark':'light');button?.addEventListener('click',()=>set(document.body.classList.contains('dark')?'light':'dark'));

@@ -1,0 +1,67 @@
+/* Readability refinements */
+body{font-size:16px}
+
+.main-nav>a{font-size:23px}
+.hero-copy>p,.promo-copy>p,.story-copy>p,.newsletter>div>p{font-size:15px;line-height:1.75}
+.eyebrow,.button,.text-link,.filter-chip,.sort-label,.product-info>p,.product-price,.newsletter form label,.newsletter form>small,.footer-brand p,.footer-contact p,.footer-column,.footer-contact>a,.footer-bottom{font-size:13px}
+.product-topline h3{font-size:20px}
+.rating{font-size:12px}
+.rating span{font-size:12px}
+.add-button{font-size:12px}
+.values-strip b{font-size:13px}
+.values-strip small{font-size:12px}
+.values-strip .value-icon{width:30px;height:30px;display:grid;place-items:center;flex:0 0 30px;color:#778865}
+.values-strip .value-icon svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.category-card>span{font-size:11px}
+.story-caption{font-size:12px}
+.site-footer{padding-top:42px}
+.footer-top{grid-template-columns:1.4fr 1fr 1fr;gap:7%;padding-bottom:32px}
+.footer-column{gap:11px}
+.footer-column>b{font-size:15px;margin-bottom:4px}
+.footer-bottom{padding-top:16px}
+.cart-item p,.remove-item,.shipping-progress,.cart-summary>small,.toast{font-size:13px}
+@media(max-width:650px){
+ body{font-size:16px}
+
+ .hero-copy>p,.promo-copy>p,.story-copy>p,.newsletter>div>p{font-size:15px}
+ .values-strip b{font-size:12px}
+ .values-strip small{font-size:11px}
+ .product-topline h3{font-size:16px}
+ .product-info>p{font-size:12px;min-height:0}
+ .product-price{font-size:12px}
+ .add-button{font-size:11px;padding:12px 5px}
+ .footer-top{grid-template-columns:1fr 1fr;gap:28px 18px}
+ .footer-brand{grid-column:1/-1}
+ .footer-brand p{margin:12px 0}
+ .footer-column{font-size:13px}
+ .footer-bottom{font-size:12px}
+}
+
+/* Newsletter email field: clear bordered input panel */
+.newsletter form{width:100%;max-width:460px}
+.newsletter form label{font-size:14px;margin-bottom:10px}
+.email-field{min-height:60px;align-items:center;border:1px solid var(--line);border-radius:4px;padding:6px;background:var(--surface);transition:border-color .2s,box-shadow .2s}
+.email-field:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #32452d18}
+.email-field input{min-width:0;padding:0 10px;font-size:15px}
+.email-field button{flex:0 0 46px;height:46px;display:grid;place-items:center;background:var(--green);color:#fff;border-radius:2px}
+.email-field button:hover{background:#4c6242}
+.newsletter form>small{line-height:1.6}
+
+/* Hero image carousel */
+.hero-visual{overflow:hidden}
+.hero-carousel{position:absolute;inset:0;overflow:hidden;background:#e3e5d9}
+.hero-slide{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;transition:transform .78s cubic-bezier(.22,.7,.2,1),opacity .65s ease;will-change:transform,opacity;pointer-events:none}
+.hero-slide.is-active{z-index:2;opacity:1;transform:translateX(0)}
+.hero-slide.is-after{z-index:1;opacity:0;transform:translateX(100%)}
+.hero-slide.is-before{z-index:1;opacity:0;transform:translateX(-100%)}
+.image-caption{z-index:3;right:132px}
+.floating-badge{z-index:4}
+.hero-carousel-controls{position:absolute;right:12px;bottom:12px;z-index:5;display:flex;align-items:center;gap:7px}
+.hero-carousel-controls>button{width:32px;height:32px;border:1px solid #ffffff88;border-radius:50%;display:grid;place-items:center;background:#263422b8;color:#fff;font-size:16px;line-height:1;backdrop-filter:blur(4px);transition:background .2s,transform .2s}
+.hero-carousel-controls>button:hover{background:#263422;transform:scale(1.06)}
+.hero-carousel-controls button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.hero-carousel-dots{display:flex;align-items:center;gap:5px;padding:0 2px}
+.hero-carousel-dots button{width:7px;height:7px;padding:0;border:0;border-radius:99px;background:#fff9;transition:width .25s,background .25s}
+.hero-carousel-dots button[aria-pressed="true"]{width:18px;background:#fff}
+@media(max-width:650px){.hero-carousel-controls{right:9px;bottom:10px;gap:5px}.hero-carousel-controls>button{width:30px;height:30px}.hero-carousel-dots{gap:4px}.image-caption{right:125px;left:14px;bottom:14px;gap:8px}.image-caption span{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.hero-slide,.hero-carousel-controls button,.hero-carousel-dots button{transition:none;will-change:auto}}
