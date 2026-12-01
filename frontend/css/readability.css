@@ -20,6 +20,7 @@ body{font-size:16px}
 .footer-column>b{font-size:15px;margin-bottom:4px}
 .footer-bottom{padding-top:16px}
 .cart-item p,.remove-item,.shipping-progress,.cart-summary>small,.toast{font-size:13px}
+.cart-item img,.cart-page-row>img,.checkout-item>img{object-fit:contain;background:#eef0e5}
 @media(max-width:650px){
  body{font-size:16px}
 
